@@ -1,11 +1,15 @@
 .logo {
     background-color: darkolivegreen;
 }
+.header {
+    background-color: darkolivegreen;
+    padding-top: 30px;
+}
 
 .logo img {
     margin-left: auto;
     margin-right: auto;
-    padding-top: 30px;
+    padding-top: 20px;
     background-color: darkolivegreen;
     display: block;
 }
@@ -15,8 +19,9 @@
     background-color: saddlebrown;
     border: solid 1px saddlebrown;
 }
-#disclaimer {
-    color: red;
+.nav {
+    text-align: center;
+    padding-bottom: 20px;
     font-size: 22px;
 }
 .h1 {
