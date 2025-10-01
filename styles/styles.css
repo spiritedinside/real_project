@@ -1,44 +1,102 @@
-.logo {
-    background-color: royalblue;
-}
 .header {
     background-color: royalblue;
     padding-top: 30px;
-}
-
-.logo img {
-    margin-left: auto;
-    margin-right: auto;
-    padding-top: 20px;
-    background-color: royalblue;
-    display: block;
+    padding-bottom: 30px;
+    border: 2px black solid;
 }
 
 .main {
     text-align: center;
     background-color: lightskyblue;
-    border: solid 1px lightskyblue;
+    border: 2px black solid;
 }
+
 .nav {
     text-align: center;
     padding-bottom: 20px;
     font-size: 22px;
 }
+
 .h1 {
     font-size: 50px;
     text-align: center;
 }
+
 #p1 {
     font-size: 22px;
     text-align: center;
     padding-bottom: 30px;
 }
+
 #p2 {
     font-size: 22px;
 }
+
 #p3 {
     font-size: 22px;
 }
+
 .em {
     font-size: 50px;
+}
+
+.footer {
+    font-size: 15px;
+    background-color: royalblue;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border: 2px black solid;
+}
+
+#eow2 {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.p1EOW {
+    font-size: 22px;
+    text-align: center;
+    border: 3px black solid;
+    width: 50%;
+    margin: 10px auto;
+    background-color: ghostwhite;
+}
+.p1Europa {
+    font-size: 22px;
+    text-align: center;
+    border: 3px black solid;
+    width: 50%;
+    margin: 10px auto;
+    background-color: ghostwhite;
+}
+#europa2 {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+#hue2 {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.p1hue {
+    font-size: 22px;
+    text-align: center;
+    border: 3px black solid;
+    width: 50%;
+    margin: 10px auto;
+    background-color: ghostwhite;
+}
+#smushi2 {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.p1smushi {
+    font-size: 22px;
+    text-align: center;
+    border: 3px black solid;
+    width: 50%;
+    margin: 10px auto;
+    background-color: ghostwhite;
 }
